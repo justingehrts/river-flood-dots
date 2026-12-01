@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-01 09:36 UTC",
+  "updated_utc": "2026-12-01 10:08 UTC",
   "gauges_fetched": 12388,
   "gauges_shown": 6969,
   "shown_by_category": {
     "major": 8,
     "moderate": 1,
     "minor": 7,
-    "action": 30,
-    "no_flooding": 6923
+    "action": 27,
+    "no_flooding": 6926
   },
   "hidden_by_category": {
     "not_defined": 4015,
@@ -23,5 +23,5 @@
     "action": 21,
     "no_flooding": 1850
   },
-  "seconds": 392.4
+  "seconds": 482.5
 }
