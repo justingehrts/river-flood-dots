@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 03:37 UTC",
+  "updated_utc": "2026-12-06 04:09 UTC",
   "gauges_fetched": 12408,
   "gauges_shown": 6967,
   "shown_by_category": {
@@ -23,5 +23,5 @@
     "action": 73,
     "no_flooding": 1784
   },
-  "seconds": 422.2
+  "seconds": 559.7
 }
