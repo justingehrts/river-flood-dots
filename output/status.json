@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 05:07 UTC",
+  "updated_utc": "2026-12-18 05:37 UTC",
   "gauges_fetched": 12472,
   "gauges_shown": 7008,
   "shown_by_category": {
@@ -15,13 +15,13 @@
     "out_of_service": 558,
     "low_threshold": 24
   },
-  "forecast_gauges_shown": 1916,
+  "forecast_gauges_shown": 1918,
   "forecast_shown_by_category": {
     "major": 4,
     "moderate": 1,
     "minor": 16,
-    "action": 56,
-    "no_flooding": 1839
+    "action": 54,
+    "no_flooding": 1843
   },
-  "seconds": 421.8
+  "seconds": 433.7
 }
