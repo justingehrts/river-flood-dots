@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-30 05:38 UTC",
+  "updated_utc": "2026-12-30 06:07 UTC",
   "gauges_fetched": 12493,
   "gauges_shown": 6969,
   "shown_by_category": {
     "major": 10,
-    "moderate": 27,
-    "minor": 70,
-    "action": 179,
-    "no_flooding": 6683
+    "moderate": 26,
+    "minor": 71,
+    "action": 184,
+    "no_flooding": 6678
   },
   "hidden_by_category": {
     "not_defined": 4066,
@@ -15,13 +15,13 @@
     "out_of_service": 605,
     "low_threshold": 22
   },
-  "forecast_gauges_shown": 1914,
+  "forecast_gauges_shown": 1913,
   "forecast_shown_by_category": {
     "major": 8,
-    "moderate": 25,
-    "minor": 57,
+    "moderate": 24,
+    "minor": 56,
     "action": 123,
-    "no_flooding": 1701
+    "no_flooding": 1702
   },
-  "seconds": 460.2
+  "seconds": 399.5
 }
